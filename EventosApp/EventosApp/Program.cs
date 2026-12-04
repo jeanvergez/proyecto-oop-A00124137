@@ -17,10 +17,10 @@ do
 
     switch (opcion)
     {
-        case 1: Console.WriteLine("Listar eventos (pendiente)"); break;
-        case 2: Console.WriteLine("Buscar evento (pendiente)"); break;
-        case 3: Console.WriteLine("Consulta con JOIN (pendiente)"); break;
-        case 4: Console.WriteLine("Estadística (pendiente)"); break;
+        case 1: Consultas.ListarEventos(); break;
+        case 2: Consultas.BuscarPorCategoria(); break;
+        case 3: Consultas.EventosConLugar(); break;
+        case 4: Consultas.InscritosPorEvento(); break;
         case 5: Console.WriteLine("Agregar evento (pendiente)"); break;
         case 6: Console.WriteLine("Actualizar evento (pendiente)"); break;
         case 7: Console.WriteLine("Eliminar evento (pendiente)"); break;
