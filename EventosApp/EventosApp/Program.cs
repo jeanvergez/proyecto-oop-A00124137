@@ -21,9 +21,9 @@ do
         case 2: Consultas.BuscarPorCategoria(); break;
         case 3: Consultas.EventosConLugar(); break;
         case 4: Consultas.InscritosPorEvento(); break;
-        case 5: Console.WriteLine("Agregar evento (pendiente)"); break;
-        case 6: Console.WriteLine("Actualizar evento (pendiente)"); break;
-        case 7: Console.WriteLine("Eliminar evento (pendiente)"); break;
+        case 5: Operaciones.AgregarEvento(); break;
+        case 6: Operaciones.ActualizarEvento(); break;
+        case 7: Operaciones.EliminarEvento(); break;
         case 0: Console.WriteLine("Saliendo del programa..."); break;
         default: Console.WriteLine("Opción inválida. Elija un número del 0 al 7."); break;
     }

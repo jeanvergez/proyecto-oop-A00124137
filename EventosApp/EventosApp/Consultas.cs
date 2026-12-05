@@ -59,7 +59,7 @@ public static class Consultas
     }
 
     // Ejecuta un SELECT e imprime el resultado como tabla
-    private static void MostrarTabla(string sql, Action<NpgsqlCommand>? parametros = null)
+    public static void MostrarTabla(string sql, Action<NpgsqlCommand>? parametros = null)
     {
         try
         {
